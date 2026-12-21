@@ -1,0 +1,13 @@
+[
+  {
+    "type": "sighting",
+    "sighting_id": "SIGHTING-PERSONAL-001-indicator--94989402-614c-40a6-a717-bf4b02d496e8",
+    "sighting_of_ref": "indicator--94989402-614c-40a6-a717-bf4b02d496e8",
+    "event_id": "PERSONAL-001",
+    "host": "SRV01",
+    "source_ip": "203.0.113.10",
+    "first_seen": "2026-12-05T15:30:00+00:00",
+    "last_seen": "2026-12-05T15:30:00+00:00",
+    "count": 1
+  }
+]

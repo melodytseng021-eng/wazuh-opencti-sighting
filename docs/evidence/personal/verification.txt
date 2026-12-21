@@ -1,0 +1,20 @@
+==================================================
+Event ID: PERSONAL-001
+Host: SRV01
+Rule ID: 5710
+Source IP: 203.0.113.10
+Timestamp: 2026-12-05T15:30:00Z
+Baseline: MATCH
+Improved: MATCH
+Reason: IP matched within validity period
+==================================================
+Event ID: PERSONAL-002
+Host: SRV01
+Rule ID: 5710
+Source IP: 203.0.113.10
+Timestamp: 2026-12-25T15:30:00Z
+Baseline: MATCH
+Improved: EXCLUDE
+Reason: Indicator outside validity period
+==================================================
+Changed conditions: ['timestamp']

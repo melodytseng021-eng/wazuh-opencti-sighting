@@ -1,0 +1,2 @@
+{"id": "PERSONAL-001", "timestamp": "2026-12-05T15:30:00Z", "agent": {"id": "001", "name": "SRV01"}, "rule": {"id": "5710", "level": 5}, "data": {"srcip": "203.0.113.10", "srcuser": "demo-user"}}
+{"id": "PERSONAL-002", "timestamp": "2026-12-25T15:30:00Z", "agent": {"id": "001", "name": "SRV01"}, "rule": {"id": "5710", "level": 5}, "data": {"srcip": "203.0.113.10", "srcuser": "demo-user"}}

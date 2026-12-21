@@ -1,0 +1,90 @@
+[
+  {
+    "event_id": "CASE-001",
+    "host": "SRV01",
+    "timestamp": "2026-12-10T12:00:00Z",
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "MATCH",
+    "reason": "IP matched within validity period",
+    "expected": "MATCH",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-002",
+    "host": "SRV01",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "EXCLUDE",
+    "reason": "Indicator outside validity period",
+    "expected": "EXCLUDE",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-003",
+    "host": "SRV01",
+    "timestamp": "2026-12-10T12:00:00Z",
+    "source_ip": "198.51.100.20",
+    "baseline": "EXCLUDE",
+    "improved": "EXCLUDE",
+    "reason": "IP not found in indicators",
+    "expected": "EXCLUDE",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-004",
+    "host": "SRV01",
+    "timestamp": "2026-12-10T12:00:00Z",
+    "source_ip": null,
+    "baseline": "INSUFFICIENT",
+    "improved": "INSUFFICIENT",
+    "reason": "Missing or invalid IP, time or host",
+    "expected": "INSUFFICIENT",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-005",
+    "host": "SRV01",
+    "timestamp": null,
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "INSUFFICIENT",
+    "reason": "Missing or invalid IP, time or host",
+    "expected": "INSUFFICIENT",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-006",
+    "host": "SRV01",
+    "timestamp": "2026-11-30T23:59:59Z",
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "EXCLUDE",
+    "reason": "Indicator outside validity period",
+    "expected": "EXCLUDE",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-007",
+    "host": "SRV01",
+    "timestamp": "2026-12-11T07:59:59+08:00",
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "MATCH",
+    "reason": "IP matched within validity period",
+    "expected": "MATCH",
+    "passed": true
+  },
+  {
+    "event_id": "CASE-008",
+    "host": "SRV01",
+    "timestamp": "2026-12-11T08:00:00+08:00",
+    "source_ip": "203.0.113.10",
+    "baseline": "MATCH",
+    "improved": "EXCLUDE",
+    "reason": "Indicator outside validity period",
+    "expected": "EXCLUDE",
+    "passed": true
+  }
+]

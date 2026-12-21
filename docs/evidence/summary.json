@@ -1,0 +1,19 @@
+{
+  "baseline": {
+    "total": 8,
+    "matches": 6,
+    "correct": 4,
+    "false_positives": 3,
+    "unsupported_matches": 1,
+    "missed_matches": 0
+  },
+  "improved": {
+    "total": 8,
+    "matches": 2,
+    "correct": 8,
+    "false_positives": 0,
+    "unsupported_matches": 0,
+    "missed_matches": 0
+  },
+  "sighting_count": 2
+}

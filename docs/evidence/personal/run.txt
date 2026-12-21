@@ -1,0 +1,25 @@
+Wazuh - OpenCTI Indicator Matching
+===========================================================================
+PERSONAL-001 Baseline: MATCH         Improved: MATCH         PASS
+PERSONAL-002 Baseline: MATCH         Improved: EXCLUDE       PASS
+===========================================================================
+{
+  "baseline": {
+    "total": 2,
+    "matches": 2,
+    "correct": 1,
+    "false_positives": 1,
+    "unsupported_matches": 0,
+    "missed_matches": 0
+  },
+  "improved": {
+    "total": 2,
+    "matches": 1,
+    "correct": 2,
+    "false_positives": 0,
+    "unsupported_matches": 0,
+    "missed_matches": 0
+  },
+  "sighting_count": 1
+}
+Results saved to: docs/evidence/personal

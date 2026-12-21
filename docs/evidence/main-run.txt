@@ -1,0 +1,31 @@
+Wazuh - OpenCTI Indicator Matching
+===========================================================================
+CASE-001   Baseline: MATCH         Improved: MATCH         PASS
+CASE-002   Baseline: MATCH         Improved: EXCLUDE       PASS
+CASE-003   Baseline: EXCLUDE       Improved: EXCLUDE       PASS
+CASE-004   Baseline: INSUFFICIENT  Improved: INSUFFICIENT  PASS
+CASE-005   Baseline: MATCH         Improved: INSUFFICIENT  PASS
+CASE-006   Baseline: MATCH         Improved: EXCLUDE       PASS
+CASE-007   Baseline: MATCH         Improved: MATCH         PASS
+CASE-008   Baseline: MATCH         Improved: EXCLUDE       PASS
+===========================================================================
+{
+  "baseline": {
+    "total": 8,
+    "matches": 6,
+    "correct": 4,
+    "false_positives": 3,
+    "unsupported_matches": 1,
+    "missed_matches": 0
+  },
+  "improved": {
+    "total": 8,
+    "matches": 2,
+    "correct": 8,
+    "false_positives": 0,
+    "unsupported_matches": 0,
+    "missed_matches": 0
+  },
+  "sighting_count": 2
+}
+Results saved to: docs/evidence

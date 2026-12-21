@@ -1,0 +1,26 @@
+{
+  "type": "bundle",
+  "id": "bundle--31eae653-2d01-4b57-9f4a-1cc0f3862a79",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94989402-614c-40a6-a717-bf4b02d496e8",
+      "created": "2026-12-01T00:00:00Z",
+      "modified": "2026-12-01T00:00:00Z",
+      "name": "Synthetic suspicious SSH source IP",
+      "description": "Synthetic indicator for offline academic testing only.",
+      "pattern": "[ipv4-addr:value = '203.0.113.10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2026-12-11T00:00:00Z",
+      "external_references": [
+        {
+          "source_name": "MITRE ATT&CK",
+          "external_id": "T1110.001",
+          "url": "https://attack.mitre.org/techniques/T1110/001/"
+        }
+      ]
+    }
+  ]
+}
